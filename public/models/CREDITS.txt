@@ -1,0 +1,8 @@
+sedan.glb
+"Generic Sedan Car" by Marcio Meireles (https://sketchfab.com/marciomeireles)
+Source: https://sketchfab.com/3d-models/generic-sedan-car-58c33766470d46e7b2aed542650494e5
+Licence: CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/)
+Changes: hidden mechanical parts removed, meshes merged, textures resized to 512px WebP, paint recoloured, Meshopt compression.
+
+../map/manchester.json
+Map data (c) OpenStreetMap contributors, Open Database Licence (https://www.openstreetmap.org/copyright)
